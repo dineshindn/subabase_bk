@@ -6,7 +6,7 @@ function withUserCount(row) {
   const { users, ...department } = row;
   return {
     ...department,
-    user_count: Number(countValue || 0),
+    user_count: Number(countValue || 0), 
   };
 }
 
