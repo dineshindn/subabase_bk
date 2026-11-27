@@ -1,0 +1,23 @@
+{
+  "name": "admin-dashboard-backend",
+  "version": "1.0.0",
+  "description": "Express REST API for the admin dashboard (Supabase)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "express",
+    "supabase",
+    "rest-api"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-validator": "^7.2.1"
+  }
+}
